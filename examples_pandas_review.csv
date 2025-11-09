@@ -1,0 +1,6 @@
+world_cup_titles,libertadores_titles,player,world_cup_category,club_state,has_won_world_cup_titles,has_won_world_cup_titles_v2,has_won_world_cup_titles_v3,has_won_world_cup_titles_v4,has_won_world_cup_titles_v5,has_won_world_cup_titles_v6,club
+2,1,"{'player_name': 'Memphis', 'age': 31}",1,SP,1.0,True,True,Yes,Yes,Yes,Corinthians
+1,3,"{'player_name': 'Arrascaeta', 'age': 31}",0,RJ,1.0,True,True,Yes,Yes,Yes,Flamengo
+0,3,"{'player_name': 'Vitor Roque', 'age': 20}",0,SP,0.0,False,False,No,No,No,Palmeiras
+2,3,"{'player_name': 'Neymar', 'age': 32}",1,SP,1.0,True,True,Yes,Yes,Yes,Santos
+3,3,"{'player_name': 'Lucas', 'age': 33}",2,SP,1.0,True,True,Yes,Yes,Yes,São Paulo
